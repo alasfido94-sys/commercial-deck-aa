@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArtiCasa Construction — Beyond Building, We Create Impact</title>
+  <meta name="description" content="ArtiCasa Construction — Leader en ConTech & PropTech à Tunis. Construction clé en main, rénovation sur-mesure, technologie IA. Votre vision, notre expertise." />
+  <meta property="og:title" content="ArtiCasa Construction" />
+  <meta property="og:description" content="Beyond building, we create impact. Construction & Rénovation — Clé en Main — Tunis, Tunisie." />
+  <meta property="og:image" content="/images/hero-key.jpeg" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/jpeg" href="./images/hero-key.jpeg" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- ====== DYNAMIC WATERMARK ====== -->
+  <div id="watermark" class="watermark">
+    <img src="./images/hero-key.jpeg" alt="" />
+  </div>
+
+  <!-- ====== PRELOADER ====== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader__content">
+      <div class="preloader__logo">
+        <img src="./images/hero-key.jpeg" alt="ArtiCasa" />
+      </div>
+      <div class="preloader__bar-track">
+        <div class="preloader__bar-fill" id="preloaderBar"></div>
+      </div>
+      <p class="preloader__text" data-i18n="preloader.loading">Chargement de l'expérience...</p>
+    </div>
+  </div>
+
+  <!-- ====== SOUND PROMPT ====== -->
+  <div id="soundPrompt" class="sound-prompt hidden">
+    <button id="soundPromptBtn" class="sound-prompt__btn">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+      <span data-i18n="sound.enable">Activer le son</span>
+    </button>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav id="navbar" class="navbar hidden">
+    <div class="navbar__progress">
+      <div class="navbar__progress-fill" id="navProgressFill"></div>
+    </div>
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo">
+        <img src="./images/hero-key.jpeg" alt="ArtiCasa" />
+        <span>ArtiCasa</span>
+      </a>
+      <div class="navbar__controls">
+        <div class="navbar__dots" id="navDots">
+          <button class="navbar__dot active" data-section="hero" aria-label="Hero"></button>
+          <button class="navbar__dot" data-section="vision" aria-label="Vision"></button>
+          <button class="navbar__dot" data-section="cle-en-main" aria-label="Clé en Main"></button>
+          <button class="navbar__dot" data-section="services" aria-label="Services"></button>
+          <button class="navbar__dot" data-section="contech" aria-label="ConTech"></button>
+          <button class="navbar__dot" data-section="tre" aria-label="TRE"></button>
+          <button class="navbar__dot" data-section="portfolio" aria-label="Portfolio"></button>
+          <button class="navbar__dot" data-section="contact" aria-label="Contact"></button>
+        </div>
+        <button id="langToggle" class="navbar__lang" aria-label="Toggle language">
+          <span class="navbar__lang-label">العربية</span>
+        </button>
+        <button id="soundToggle" class="navbar__sound" aria-label="Toggle sound">
+          <svg class="sound-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+          <svg class="sound-off" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== MAIN CONTENT ====== -->
+  <main id="mainContent">
+
+    <!-- SECTION 1: HERO -->
+    <section id="hero" class="section section--hero">
+      <canvas id="heroCanvas" class="hero__canvas"></canvas>
+      <div class="hero__grid-overlay"></div>
+      <div class="hero__content">
+        <div class="hero__image-wrapper">
+          <img src="./images/hero-key.jpeg" alt="ArtiCasa Construction — Key to your dream home" class="hero__image" />
+        </div>
+        <h1 class="hero__title" data-i18n="hero.title">ArtiCasa Construction</h1>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">Beyond building, we create impact.</p>
+        <p class="hero__subtitle-ar" data-i18n="hero.subtitleAr">ما وراء البناء، نصنع الأثر</p>
+      </div>
+      <div class="hero__scroll-indicator">
+        <span data-i18n="hero.discover">Découvrir</span>
+        <div class="hero__chevron">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: VISION -->
+    <section id="vision" class="section section--vision">
+      <div class="section__container">
+        <div class="vision__split">
+          <div class="vision__text">
+            <span class="section__label" data-i18n="vision.label">Notre Vision</span>
+            <h2 class="vision__headline" data-i18n="vision.headline">Nous ne construisons pas des bâtiments. Nous transformons des rêves architecturaux en réalité tangible.</h2>
+            <p class="vision__description" data-i18n="vision.description">ArtiCasa Construction est une entreprise leader dans le domaine de la construction technique et technologique (ConTech & PropTech), fondée par M. Ahmed Ennajeh. Stratégiquement basée à l'Avenue Kheireddine Pacha, au cœur de Tunis.</p>
+            <p class="vision__founder" data-i18n="vision.founder">Fondée par M. Ahmed Ennajeh — Avenue Kheireddine Pacha, Tunis</p>
+          </div>
+          <div class="vision__image">
+            <img src="./images/vision-bg.png" alt="ArtiCasa Construction Vision" loading="lazy" />
+          </div>
+        </div>
+        <div class="vision__cards">
+          <div class="vision__card" data-reveal>
+            <div class="vision__card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/><path d="M9 20v-5h6v5"/></svg>
+            </div>
+            <h3 data-i18n="vision.card1Title">ConTech & PropTech</h3>
+            <p data-i18n="vision.card1Desc">Innovation technologique au service de la construction</p>
+          </div>
+          <div class="vision__card" data-reveal>
+            <div class="vision__card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+            </div>
+            <h3 data-i18n="vision.card2Title">Clé en Main</h3>
+            <p data-i18n="vision.card2Desc">De l'esquisse initiale à la remise finale des clés</p>
+          </div>
+          <div class="vision__card" data-reveal>
+            <div class="vision__card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3 data-i18n="vision.card3Title">Sur-Mesure</h3>
+            <p data-i18n="vision.card3Desc">Personnalisation absolue — votre imagination est la seule limite</p>
+          </div>
+          <div class="vision__card" data-reveal>
+            <div class="vision__card-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 data-i18n="vision.card4Title">Équipe Intégrée</h3>
+            <p data-i18n="vision.card4Desc">Architectes & Ingénieurs sous un seul toit</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CLÉ EN MAIN -->
+    <section id="cle-en-main" class="section section--cle">
+      <div class="section__container">
+        <span class="section__label" data-i18n="cle.label">Notre Processus</span>
+        <h2 class="section__title" data-i18n="cle.title">Un Seul Partenaire. De A à Z.</h2>
+        <p class="section__subtitle" data-i18n="cle.subtitle">Un seul interlocuteur. Un seul responsable. Zéro stress.</p>
+        <div class="cle__timeline">
+          <div class="cle__timeline-track">
+            <div class="cle__timeline-fill" id="cleTimelineFill"></div>
+          </div>
+          <div class="cle__phases">
+            <div class="cle__phase" data-phase="1">
+              <div class="cle__phase-dot"></div>
+              <div class="cle__phase-content">
+                <div class="cle__phase-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                </div>
+                <h4 data-i18n="cle.phase1Title">Esquisse</h4>
+                <p data-i18n="cle.phase1Desc">Conception initiale et vision architecturale</p>
+              </div>
+            </div>
+            <div class="cle__phase" data-phase="2">
+              <div class="cle__phase-dot"></div>
+              <div class="cle__phase-content">
+                <div class="cle__phase-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                </div>
+                <h4 data-i18n="cle.phase2Title">Conception</h4>
+                <p data-i18n="cle.phase2Desc">Plans architecturaux détaillés et modélisation 3D</p>
+              </div>
+            </div>
+            <div class="cle__phase" data-phase="3">
+              <div class="cle__phase-dot"></div>
+              <div class="cle__phase-content">
+                <div class="cle__phase-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                </div>
+                <h4 data-i18n="cle.phase3Title">Permis</h4>
+                <p data-i18n="cle.phase3Desc">Autorisations administratives et démarches légales</p>
+              </div>
+            </div>
+            <div class="cle__phase" data-phase="4">
+              <div class="cle__phase-dot"></div>
+              <div class="cle__phase-content">
+                <div class="cle__phase-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/></svg>
+                </div>
+                <h4 data-i18n="cle.phase4Title">Exécution</h4>
+                <p data-i18n="cle.phase4Desc">Phase de construction avec suivi rigoureux</p>
+              </div>
+            </div>
+            <div class="cle__phase" data-phase="5">
+              <div class="cle__phase-dot"></div>
+              <div class="cle__phase-content">
+                <div class="cle__phase-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h4 data-i18n="cle.phase5Title">Finitions</h4>
+                <p data-i18n="cle.phase5Desc">Aménagement intérieur et touches finales premium</p>
+              </div>
+            </div>
+            <div class="cle__phase" data-phase="6">
+              <div class="cle__phase-dot"></div>
+              <div class="cle__phase-content">
+                <div class="cle__phase-icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+                </div>
+                <h4 data-i18n="cle.phase6Title">Remise des Clés</h4>
+                <p data-i18n="cle.phase6Desc">Livraison de votre rêve, clé en main 🔑</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: SERVICES -->
+    <section id="services" class="section section--services">
+      <div class="section__container">
+        <span class="section__label" data-i18n="services.label">Nos Services</span>
+        <h2 class="section__title" data-i18n="services.title">Construction & Rénovation</h2>
+        <p class="section__subtitle" data-i18n="services.subtitle">Votre imagination est la seule limite.</p>
+        <div class="services__split">
+          <div class="services__panel" data-reveal="left">
+            <div class="services__panel-image">
+              <img src="./images/construction-neuve.png" alt="Construction Neuve" loading="lazy" />
+            </div>
+            <div class="services__panel-content">
+              <h3 data-i18n="services.construction.title">Construction Neuve</h3>
+              <p data-i18n="services.construction.desc">Gestion complète des terrassements, du gros œuvre, des installations techniques et des finitions avec une précision extrême. De la première fondation au dernier détail.</p>
+              <ul class="services__list">
+                <li data-i18n="services.construction.item1">Terrassements & Fondations</li>
+                <li data-i18n="services.construction.item2">Gros Œuvre & Structure</li>
+                <li data-i18n="services.construction.item3">Installations Techniques</li>
+                <li data-i18n="services.construction.item4">Finitions Premium</li>
+              </ul>
+            </div>
+          </div>
+          <div class="services__panel" data-reveal="right">
+            <div class="services__panel-image">
+              <img src="./images/renovation.png" alt="Rénovation" loading="lazy" />
+            </div>
+            <div class="services__panel-content">
+              <h3 data-i18n="services.renovation.title">Rénovation & Réaménagement</h3>
+              <p data-i18n="services.renovation.desc">Interventions intelligentes dans les bâtiments existants pour transformer vos espaces — cuisines, salons, restructuration complète — avec flexibilité et professionnalisme.</p>
+              <ul class="services__list">
+                <li data-i18n="services.renovation.item1">Restructuration Complète</li>
+                <li data-i18n="services.renovation.item2">Cuisines & Salles de Bain</li>
+                <li data-i18n="services.renovation.item3">Espaces de Vie Modernes</li>
+                <li data-i18n="services.renovation.item4">Mise aux Normes</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONTECH -->
+    <section id="contech" class="section section--contech">
+      <div class="section__container">
+        <span class="section__label" data-i18n="contech.label">Avantage Technologique</span>
+        <h2 class="section__title" data-i18n="contech.title">La Construction, Réinventée.</h2>
+        <p class="section__subtitle" data-i18n="contech.subtitle">Ce qui fait d'ArtiCasa un concurrent redoutable, dépassant largement les entreprises traditionnelles.</p>
+        <div class="contech__features">
+          <div class="contech__feature" data-reveal>
+            <div class="contech__feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 data-i18n="contech.feat1Title">Portail Client Numérique</h3>
+            <p data-i18n="contech.feat1Desc">Suivez l'avancement de votre projet en toute transparence, depuis n'importe où dans le monde.</p>
+            <span class="contech__badge" data-i18n="contech.feat1Badge">Transparence totale</span>
+          </div>
+          <div class="contech__feature" data-reveal>
+            <div class="contech__feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M20 12a8 8 0 0 0-8-8v8h8z" fill="currentColor" opacity="0.2"/></svg>
+            </div>
+            <h3 data-i18n="contech.feat2Title">Conception par IA</h3>
+            <p data-i18n="contech.feat2Desc">Génération instantanée de conceptions et de rendus 3D de haute précision. Visualisez vos espaces avant la première brique.</p>
+            <span class="contech__badge" data-i18n="contech.feat2Badge">Précision inégalée</span>
+          </div>
+          <div class="contech__feature" data-reveal>
+            <div class="contech__feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 data-i18n="contech.feat3Title">Efficacité Opérationnelle</h3>
+            <p data-i18n="contech.feat3Desc">Algorithmes intelligents pour optimiser plannings, quantités exactes et réduction du gaspillage. Livraison en temps record.</p>
+            <span class="contech__badge" data-i18n="contech.feat3Badge">Livraison record</span>
+          </div>
+        </div>
+        <div class="contech__portal">
+          <div class="contech__portal-glow"></div>
+          <img src="./images/contech-portal.png" alt="ArtiCasa Digital Portal" loading="lazy" />
+          <p class="contech__portal-caption" data-i18n="contech.portalCaption">Notre plateforme numérique unifiée — votre projet, en temps réel.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: TRE -->
+    <section id="tre" class="section section--tre">
+      <div class="section__container">
+        <span class="section__label" data-i18n="tre.label">Diaspora & International</span>
+        <h2 class="section__title" data-i18n="tre.title">Vous Êtes Loin. Votre Maison Est Entre Nos Mains.</h2>
+        <p class="section__subtitle" data-i18n="tre.subtitle">Construisez ou rénovez en Tunisie sans vous déplacer.</p>
+        <div class="tre__map">
+          <svg id="treMap" class="tre__map-svg" viewBox="0 0 800 400"></svg>
+        </div>
+        <div class="tre__features">
+          <div class="tre__feature" data-reveal>
+            <div class="tre__feature-icon">📱</div>
+            <h3 data-i18n="tre.feat1Title">Suivi à Distance</h3>
+            <p data-i18n="tre.feat1Desc">Monitoring en temps réel de votre projet via notre portail numérique</p>
+          </div>
+          <div class="tre__feature" data-reveal>
+            <div class="tre__feature-icon">🎥</div>
+            <h3 data-i18n="tre.feat2Title">Appels Vidéo</h3>
+            <p data-i18n="tre.feat2Desc">Réunions en face-à-face avec votre équipe sur le chantier</p>
+          </div>
+          <div class="tre__feature" data-reveal>
+            <div class="tre__feature-icon">📋</div>
+            <h3 data-i18n="tre.feat3Title">Rapports Périodiques</h3>
+            <p data-i18n="tre.feat3Desc">Mises à jour régulières avec photos et vidéos du chantier</p>
+          </div>
+        </div>
+        <p class="tre__closer" data-i18n="tre.closer">Le partenaire de confiance pour la diaspora tunisienne et les investisseurs étrangers.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 7: PORTFOLIO -->
+    <section id="portfolio" class="section section--portfolio">
+      <div class="section__container">
+        <span class="section__label" data-i18n="portfolio.label">Nos Réalisations</span>
+        <h2 class="section__title" data-i18n="portfolio.title">L'Excellence, Projet Après Projet.</h2>
+        <div class="portfolio__grid">
+          <div class="portfolio__card" data-reveal>
+            <div class="portfolio__card-image">
+              <img src="./images/portfolio-1.png" alt="Villa Résidentielle Luxe" loading="lazy" />
+            </div>
+            <div class="portfolio__card-info">
+              <h3 data-i18n="portfolio.p1Title">Villa Résidentielle Luxe</h3>
+              <span data-i18n="portfolio.p1Type">Résidentiel — Tunis</span>
+            </div>
+          </div>
+          <div class="portfolio__card" data-reveal>
+            <div class="portfolio__card-image">
+              <img src="./images/portfolio-2.png" alt="Siège Commercial" loading="lazy" />
+            </div>
+            <div class="portfolio__card-info">
+              <h3 data-i18n="portfolio.p2Title">Siège Commercial Moderne</h3>
+              <span data-i18n="portfolio.p2Type">Commercial — La Marsa</span>
+            </div>
+          </div>
+          <div class="portfolio__card" data-reveal>
+            <div class="portfolio__card-image">
+              <img src="./images/portfolio-3.png" alt="Appartement Premium" loading="lazy" />
+            </div>
+            <div class="portfolio__card-info">
+              <h3 data-i18n="portfolio.p3Title">Rénovation Appartement Premium</h3>
+              <span data-i18n="portfolio.p3Type">Rénovation — Lac 2</span>
+            </div>
+          </div>
+          <div class="portfolio__card" data-reveal>
+            <div class="portfolio__card-image">
+              <img src="./images/portfolio-4.png" alt="Résidence Multi-étages" loading="lazy" />
+            </div>
+            <div class="portfolio__card-info">
+              <h3 data-i18n="portfolio.p4Title">Résidence Multi-étages</h3>
+              <span data-i18n="portfolio.p4Type">Résidentiel — Ennasr</span>
+            </div>
+          </div>
+          <div class="portfolio__card" data-reveal>
+            <div class="portfolio__card-image">
+              <img src="./images/portfolio-5.png" alt="Bureau Exécutif" loading="lazy" />
+            </div>
+            <div class="portfolio__card-info">
+              <h3 data-i18n="portfolio.p5Title">Aménagement Bureau Exécutif</h3>
+              <span data-i18n="portfolio.p5Type">Corporate — Centre Urbain Nord</span>
+            </div>
+          </div>
+          <div class="portfolio__card" data-reveal>
+            <div class="portfolio__card-image">
+              <img src="./images/portfolio-6.png" alt="Villa Méditerranéenne" loading="lazy" />
+            </div>
+            <div class="portfolio__card-info">
+              <h3 data-i18n="portfolio.p6Title">Villa Méditerranéenne</h3>
+              <span data-i18n="portfolio.p6Type">Résidentiel — Hammamet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: CONTACT -->
+    <section id="contact" class="section section--contact">
+      <div class="section__container">
+        <h2 class="contact__headline" data-i18n="contact.headline">Votre vision mérite un partenaire d'exception.</h2>
+        <p class="contact__subline" data-i18n="contact.subline">Construisons ensemble.</p>
+        <div class="contact__logo">
+          <img src="./images/logo-key.jpeg" alt="ArtiCasa Logo" />
+        </div>
+        <a href="https://wa.me/21693233037" target="_blank" rel="noopener" class="contact__cta" id="whatsappCta">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 0 0 .613.613l4.458-1.495A11.952 11.952 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.344 0-4.512-.81-6.222-2.163l-.435-.345-3.1 1.04 1.04-3.1-.345-.435A9.956 9.956 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          <span data-i18n="contact.ctaText">Contacter sur WhatsApp</span>
+        </a>
+        <div class="contact__info">
+          <p class="contact__phone">📞 +216 93 233 037</p>
+          <p class="contact__address" data-i18n="contact.address">📍 Avenue Kheireddine Pacha, Tunis, Tunisie</p>
+        </div>
+      </div>
+      <footer class="footer">
+        <p>© 2026 ArtiCasa Construction — <span data-i18n="footer.rights">Tous droits réservés</span></p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- ====== CUSTOM CURSOR (Desktop) ====== -->
+  <div id="customCursor" class="custom-cursor">
+    <div class="custom-cursor__dot"></div>
+    <div class="custom-cursor__ring"></div>
+  </div>
+
+  <!-- External Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.3.21/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Application Logic -->
+  <script src="./js/components/sound.js"></script>
+  <script src="./js/utils/smooth-scroll.js"></script>
+  <script src="./js/utils/i18n.js"></script>
+  <script src="./js/three/particles.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
